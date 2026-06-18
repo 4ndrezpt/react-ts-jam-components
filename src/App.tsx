@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
 import { Counter } from './components/Counter'
-import { TimerParent } from './components/TimerParent'
+import { Timer } from './components/Timer'
 
 export const  App = () => {
   const localValue = window.matchMedia('(prefers-color-scheme: dark}').matches;
@@ -20,9 +20,9 @@ export const  App = () => {
         handleChange={()=>setIsDark(!isDark)}
       ></Navbar>
 
-      <section>
-        <TimerParent></TimerParent>
-      </section>
+
+      <Timer></Timer>
+
 
       <Footer></Footer>
     </div>

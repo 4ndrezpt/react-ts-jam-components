@@ -84,11 +84,11 @@ box-sizing: border-box;
         --bg-900: #f5f5f5;
         --bg-strong: #fafafa;
         --dk-color: #393939;
-        --bg-lg-color: #ababab;
+        --bg-lg-color: #2c2c2c;
         --bg-dk-color: #131b36;
         --fg-color: #d3d5d6;
         --bg-color: #cfcfcf;
-        --mdg-color: #494c69;
+        --mdg-color: #2c2c2c;
         --mdg-darken-color: #7f8196;
         --main-color: #1a936d;
         --main-tint-3: #114a5f;
@@ -161,11 +161,11 @@ box-sizing: border-box;
     --bg-900: #f5f5f5;
     --bg-strong: #fafafa;
     --dk-color: #393939;
-    --bg-lg-color: #494c69;
+    --bg-lg-color: #2c2c2c;
     --bg-dk-color: #131b36;
     --fg-color: #aaaaaa;
     --bg-color: #cfcfcf;
-    --mdg-color: #494c69;
+    --mdg-color: #2c2c2c;
     --mdg-darken-color: #1b1c36;
     --mdg-lighten-color: #5b5d78;
     --main-color: #1a936d;
@@ -634,7 +634,7 @@ table {
     padding: 21px;
 }
 footer {
-    background-color: #282828;
+    background-color: #1a1a1a;
     color: var(--lg-color);
     max-height: 150px;
     margin-top: auto;
@@ -661,7 +661,7 @@ footer {
         max-height: 100%;
         max-width: 400px;
         overflow-y: hidden;
-        padding-top: 8px;
+        padding: 8px;
         &:hover{
             background-color: #333;
         }

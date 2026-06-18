@@ -1,10 +1,12 @@
 import "../styles/ButtonBase.css";
+
 type ButtonBaseProps = {
   label: string;
   className: string;
   onClick?: ()=>void | null;
   children: React.ReactNode | null;
 }
+
 export const ButtonBase=(
   {label, className, onClick=null, children=null} : ButtonBaseProps
 )=>{
